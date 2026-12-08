@@ -23,3 +23,7 @@ Battery Hog (`apps/battery-hog`) — нативное macOS-приложение
 
 ## Секреты и Git
 Храни секреты вне Git. Запускай Gitleaks по индексу перед коммитом.
+
+<!-- spdev-git-workflow-v1 -->
+Для Codex, Harness и Antigravity действует [Git Workflow v1](docs/standards/git-workflow-v1.md).
+Независимая приёмка текущего SHA обязательна перед слиянием.
