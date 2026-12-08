@@ -1,0 +1,13 @@
+name: SPDev Git Workflow
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, reopened, synchronize, edited, ready_for_review]
+  merge_group:
+
+permissions:
+  contents: read
+
+jobs:
+  policy:
+    uses: ./.github/workflows/spdev-policy-v1.yml
